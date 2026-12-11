@@ -1,0 +1,119 @@
+{
+ "dani_1": {
+  "strip": "dani_1.png",
+  "panels": [
+   "dani_1_p1.png",
+   "dani_1_p2.png",
+   "dani_1_p3.png"
+  ],
+  "scenes_en": [
+   "a school classroom: a boy with curly ginger hair stands at his desk reading aloud from a sheet of paper",
+   "his classmates turning round in their seats and laughing behind their hands",
+   "the boy sitting down again, hiding his face behind the paper"
+  ]
+ },
+ "dani_2": {
+  "strip": "dani_2.png",
+  "panels": [
+   "dani_2_p1.png",
+   "dani_2_p2.png",
+   "dani_2_p3.png"
+  ],
+  "scenes_en": [
+   "a warm kitchen: his mother laughing, her hand on his shoulder, while he pulls a funny face",
+   "a close view of him smiling very widely",
+   "alone in a dim hallway, the smile gone, leaning against the wall, tired"
+  ]
+ },
+ "dani_3": {
+  "strip": "dani_3.png",
+  "panels": [
+   "dani_3_p1.png",
+   "dani_3_p2.png",
+   "dani_3_p3.png"
+  ],
+  "scenes_en": [
+   "his small bedroom at night with a mirror on the wardrobe door",
+   "him in front of the mirror making a big comic gesture",
+   "his reflection in the mirror looking back at him, not smiling"
+  ]
+ },
+ "maru_1": {
+  "strip": "maru_1.png",
+  "panels": [
+   "maru_1_p1.png",
+   "maru_1_p2.png",
+   "maru_1_p3.png"
+  ],
+  "scenes_en": [
+   "a big airport hall: a young woman with a long dark braid and a yellow shawl pulling a suitcase",
+   "behind a glass wall, her mother crying with one hand on the glass",
+   "the young woman walking away down a long corridor, looking back over her shoulder"
+  ]
+ },
+ "maru_2": {
+  "strip": "maru_2.png",
+  "panels": [
+   "maru_2_p1.png",
+   "maru_2_p2.png",
+   "maru_2_p3.png"
+  ],
+  "scenes_en": [
+   "a small rented room with a tiny plastic Christmas tree",
+   "the young woman eating a plain supermarket arepa alone at a small table",
+   "the window at night with other families' warm lights across the street"
+  ]
+ },
+ "maru_3": {
+  "strip": "maru_3.png",
+  "panels": [
+   "maru_3_p1.png",
+   "maru_3_p2.png",
+   "maru_3_p3.png"
+  ],
+  "scenes_en": [
+   "a classroom: the young woman speaking with her hand raised",
+   "a teacher frowning, one hand cupped to her ear",
+   "the young woman looking down at her desk, quiet"
+  ]
+ },
+ "maru_4": {
+  "strip": "maru_4.png",
+  "panels": [
+   "maru_4_p1.png",
+   "maru_4_p2.png",
+   "maru_4_p3.png"
+  ],
+  "scenes_en": [
+   "the young woman at a desk holding a phone up for a video call",
+   "the phone screen: an old grandmother with a confused, searching look",
+   "the young woman hugging the phone to her chest, eyes closed"
+  ]
+ },
+ "maru_5": {
+  "strip": "maru_5.png",
+  "panels": [
+   "maru_5_p1.png",
+   "maru_5_p2.png",
+   "maru_5_p3.png"
+  ],
+  "scenes_en": [
+   "her small room on a quiet Sunday morning, the bed unmade",
+   "the afternoon: sitting by the window, the phone silent beside her",
+   "the evening: sitting on the floor with a notebook, a small calm smile"
+  ]
+ },
+ "maru_celia": {
+  "strip": "maru_celia.png",
+  "panels": [
+   "maru_celia_p1.png",
+   "maru_celia_p2.png",
+   "maru_celia_p3.png"
+  ],
+  "scenes_en": [
+   "a sunny patio with a small tree covered in bright yellow blossoms",
+   "an old grandmother pressing a seed into the hand of a girl with a dark braid",
+   "the seed resting in her open palm"
+  ]
+ }
+}

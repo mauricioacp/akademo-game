@@ -1,0 +1,83 @@
+{
+ "world": {
+  "w": 880,
+  "h": 270,
+  "K": 0.6,
+  "unit": "1 wu = 1 art px; movement is in screen px (top-down 3/4, no projection for movement); K only squashes ground-plane effects"
+ },
+ "ground": "ground.png",
+ "walk": "walk.png (white = walkable, black = blocked; standing props add their own colliders from props.json)",
+ "features": {
+  "stage": [
+   {
+    "rect": [
+     330,
+     30,
+     220,
+     66
+    ]
+   }
+  ],
+  "exits": [
+   {
+    "to": "hub",
+    "rect": [
+     860,
+     200,
+     20,
+     40
+    ]
+   }
+  ],
+  "pedestals": [
+   {
+    "i": 0,
+    "x": 629,
+    "y": 205
+   },
+   {
+    "i": 1,
+    "x": 541,
+    "y": 232
+   },
+   {
+    "i": 2,
+    "x": 440,
+    "y": 242
+   },
+   {
+    "i": 3,
+    "x": 338,
+    "y": 232
+   },
+   {
+    "i": 4,
+    "x": 250,
+    "y": 205
+   }
+  ],
+  "hiding": [
+   {
+    "id": "wings",
+    "x": 320,
+    "y": 70
+   },
+   {
+    "id": "tier_gap",
+    "x": 600,
+    "y": 150
+   },
+   {
+    "id": "prompter",
+    "x": 440,
+    "y": 104
+   }
+  ]
+ },
+ "props": [],
+ "lights": [],
+ "ambient": {
+  "color": "#6a7fb0",
+  "intensity": 0.85
+ }
+}

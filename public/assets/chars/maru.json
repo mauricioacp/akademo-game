@@ -1,0 +1,77 @@
+{
+ "frameSize": [
+  48,
+  64
+ ],
+ "anchor": [
+  24,
+  61
+ ],
+ "height": 64,
+ "animations": {
+  "idle": {
+   "fps": 1,
+   "loop": true,
+   "dirs": {
+    "S": [
+     "maru_idle_S"
+    ],
+    "E": [
+     "maru_idle_E"
+    ],
+    "N": [
+     "maru_idle_N"
+    ],
+    "W": [
+     "maru_idle_W"
+    ]
+   }
+  },
+  "walk": {
+   "fps": 10,
+   "loop": true,
+   "events": {
+    "contact": [
+     0,
+     3
+    ]
+   },
+   "strideWu": 22,
+   "dirs": {
+    "S": [
+     "maru_walk_S_0",
+     "maru_walk_S_1",
+     "maru_walk_S_2",
+     "maru_walk_S_3",
+     "maru_walk_S_4",
+     "maru_walk_S_5"
+    ],
+    "E": [
+     "maru_walk_E_0",
+     "maru_walk_E_1",
+     "maru_walk_E_2",
+     "maru_walk_E_3",
+     "maru_walk_E_4",
+     "maru_walk_E_5"
+    ],
+    "N": [
+     "maru_walk_N_0",
+     "maru_walk_N_1",
+     "maru_walk_N_2",
+     "maru_walk_N_3",
+     "maru_walk_N_4",
+     "maru_walk_N_5"
+    ],
+    "W": [
+     "maru_walk_W_0",
+     "maru_walk_W_1",
+     "maru_walk_W_2",
+     "maru_walk_W_3",
+     "maru_walk_W_4",
+     "maru_walk_W_5"
+    ]
+   }
+  }
+ },
+ "notes": "Facings S,E,N generated, W = flipped E. Diagonal movement uses E/W (or S/N) by the dominant axis. Idle = design-sheet game-scale sprite (single frame; add a 1-px breathing bob in code). Other poses (sit, breathe, throw, juggle, kick, plant) are not drawn: use idle + tweens."
+}

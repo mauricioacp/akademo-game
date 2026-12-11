@@ -1,0 +1,150 @@
+{
+ "world": {
+  "w": 880,
+  "h": 470,
+  "K": 0.6,
+  "unit": "1 wu = 1 art px; movement is in screen px (top-down 3/4, no projection for movement); K only squashes ground-plane effects"
+ },
+ "ground": "ground.png",
+ "walk": "walk.png (white = walkable, black = blocked; standing props add their own colliders from props.json)",
+ "features": {
+  "exits": [
+   {
+    "to": "teatro",
+    "rect": [
+     120,
+     30,
+     40,
+     24
+    ]
+   },
+   {
+    "to": "estanque",
+    "rect": [
+     420,
+     30,
+     40,
+     24
+    ]
+   },
+   {
+    "to": "zarzal",
+    "rect": [
+     740,
+     30,
+     40,
+     24
+    ]
+   },
+   {
+    "to": "huerto",
+    "rect": [
+     856,
+     250,
+     24,
+     40
+    ]
+   },
+   {
+    "to": "rio",
+    "rect": [
+     0,
+     250,
+     24,
+     40
+    ]
+   },
+   {
+    "to": "verja",
+    "rect": [
+     420,
+     450,
+     40,
+     20
+    ]
+   }
+  ],
+  "pond": [
+   {
+    "cx": 440,
+    "cy": 255,
+    "rx": 72,
+    "ry": 44
+   }
+  ],
+  "beds": [
+   {
+    "i": 0,
+    "x": 369,
+    "y": 343,
+    "w": 40,
+    "h": 24
+   },
+   {
+    "i": 1,
+    "x": 281,
+    "y": 276,
+    "w": 40,
+    "h": 24
+   },
+   {
+    "i": 2,
+    "x": 312,
+    "y": 194,
+    "w": 40,
+    "h": 24
+   },
+   {
+    "i": 3,
+    "x": 439,
+    "y": 157,
+    "w": 40,
+    "h": 24
+   },
+   {
+    "i": 4,
+    "x": 567,
+    "y": 194,
+    "w": 40,
+    "h": 24
+   },
+   {
+    "i": 5,
+    "x": 598,
+    "y": 276,
+    "w": 40,
+    "h": 24
+   },
+   {
+    "i": 6,
+    "x": 510,
+    "y": 343,
+    "w": 40,
+    "h": 24
+   }
+  ],
+  "spawns": [
+   {
+    "id": "gate",
+    "x": 440,
+    "y": 455
+   },
+   {
+    "id": "firepit",
+    "x": 478,
+    "y": 322
+   },
+   {
+    "id": "bench",
+    "x": 395,
+    "y": 322
+   }
+  ]
+ },
+ "props": [],
+ "lights": [],
+ "ambient": {
+  "color": "#6a7fb0",
+  "intensity": 0.85
+ }
+}

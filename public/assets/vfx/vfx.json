@@ -1,0 +1,106 @@
+{
+ "effects": {
+  "ripple": {
+   "frames": [
+    "ripple_0",
+    "ripple_1",
+    "ripple_2",
+    "ripple_3",
+    "ripple_4",
+    "ripple_5",
+    "ripple_6",
+    "ripple_7"
+   ],
+   "fps": 14,
+   "loop": false,
+   "blend": "normal",
+   "plane": "ground"
+  },
+  "reveal_ring": {
+   "frames": [
+    "reveal_ring_0",
+    "reveal_ring_1",
+    "reveal_ring_2",
+    "reveal_ring_3",
+    "reveal_ring_4",
+    "reveal_ring_5"
+   ],
+   "fps": 10,
+   "loop": true,
+   "blend": "add",
+   "plane": "ground"
+  },
+  "chispa": {
+   "frames": [
+    "chispa_0",
+    "chispa_1",
+    "chispa_2",
+    "chispa_3"
+   ],
+   "fps": 6,
+   "loop": true,
+   "blend": "normal",
+   "plane": "upright"
+  },
+  "firefly": {
+   "frames": [
+    "firefly_0",
+    "firefly_1",
+    "firefly_2",
+    "firefly_3"
+   ],
+   "fps": 4,
+   "loop": true,
+   "blend": "add",
+   "plane": "upright"
+  },
+  "fog_wisp": {
+   "frames": [
+    "fog_wisp_0",
+    "fog_wisp_1",
+    "fog_wisp_2"
+   ],
+   "fps": 0,
+   "loop": false,
+   "blend": "normal",
+   "plane": "upright"
+  },
+  "petal_burst": {
+   "frames": [
+    "petal_burst_0",
+    "petal_burst_1",
+    "petal_burst_2",
+    "petal_burst_3",
+    "petal_burst_4",
+    "petal_burst_5"
+   ],
+   "fps": 12,
+   "loop": false,
+   "blend": "normal",
+   "plane": "upright"
+  },
+  "stone_rings": {
+   "frames": [
+    "stone_rings_0",
+    "stone_rings_1",
+    "stone_rings_2",
+    "stone_rings_3",
+    "stone_rings_4",
+    "stone_rings_5",
+    "stone_rings_6",
+    "stone_rings_7"
+   ],
+   "fps": 14,
+   "loop": false,
+   "blend": "normal",
+   "plane": "ground"
+  },
+  "_procedural": {
+   "beam": "light beams for the Huerto puzzle: 2-px lines in #ffd27a with a 1-px #fff2c4 core, drawn by the engine on the 16-px grid",
+   "breathe_vignette": "engine postFX",
+   "zone_grade": "engine colour matrix (saturation 0.35 when unsolved)",
+   "shadow_bridge": "engine: extruded dark-teal quad from the east socket",
+   "fog_layer": "fog_wisp sprites at alpha 0.35-0.6, scrolling"
+  }
+ }
+}

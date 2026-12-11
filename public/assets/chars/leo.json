@@ -1,0 +1,77 @@
+{
+ "frameSize": [
+  48,
+  64
+ ],
+ "anchor": [
+  24,
+  61
+ ],
+ "height": 64,
+ "animations": {
+  "idle": {
+   "fps": 1,
+   "loop": true,
+   "dirs": {
+    "S": [
+     "leo_idle_S"
+    ],
+    "E": [
+     "leo_idle_E"
+    ],
+    "N": [
+     "leo_idle_N"
+    ],
+    "W": [
+     "leo_idle_W"
+    ]
+   }
+  },
+  "walk": {
+   "fps": 10,
+   "loop": true,
+   "events": {
+    "contact": [
+     0,
+     3
+    ]
+   },
+   "strideWu": 22,
+   "dirs": {
+    "S": [
+     "leo_walk_S_0",
+     "leo_walk_S_1",
+     "leo_walk_S_2",
+     "leo_walk_S_3",
+     "leo_walk_S_4",
+     "leo_walk_S_5"
+    ],
+    "E": [
+     "leo_walk_E_0",
+     "leo_walk_E_1",
+     "leo_walk_E_2",
+     "leo_walk_E_3",
+     "leo_walk_E_4",
+     "leo_walk_E_5"
+    ],
+    "N": [
+     "leo_walk_N_0",
+     "leo_walk_N_1",
+     "leo_walk_N_2",
+     "leo_walk_N_3",
+     "leo_walk_N_4",
+     "leo_walk_N_5"
+    ],
+    "W": [
+     "leo_walk_W_0",
+     "leo_walk_W_1",
+     "leo_walk_W_2",
+     "leo_walk_W_3",
+     "leo_walk_W_4",
+     "leo_walk_W_5"
+    ]
+   }
+  }
+ },
+ "notes": "Facings S,E,N generated, W = flipped E. Diagonal movement uses E/W (or S/N) by the dominant axis. Idle = design-sheet game-scale sprite (single frame; add a 1-px breathing bob in code). Other poses (sit, breathe, throw, juggle, kick, plant) are not drawn: use idle + tweens."
+}
