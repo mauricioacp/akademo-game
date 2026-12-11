@@ -1,0 +1,77 @@
+{
+ "frameSize": [
+  48,
+  64
+ ],
+ "anchor": [
+  24,
+  61
+ ],
+ "height": 64,
+ "animations": {
+  "idle": {
+   "fps": 1,
+   "loop": true,
+   "dirs": {
+    "S": [
+     "ainhoa_idle_S"
+    ],
+    "E": [
+     "ainhoa_idle_E"
+    ],
+    "N": [
+     "ainhoa_idle_N"
+    ],
+    "W": [
+     "ainhoa_idle_W"
+    ]
+   }
+  },
+  "walk": {
+   "fps": 10,
+   "loop": true,
+   "events": {
+    "contact": [
+     0,
+     3
+    ]
+   },
+   "strideWu": 22,
+   "dirs": {
+    "S": [
+     "ainhoa_walk_S_0",
+     "ainhoa_walk_S_1",
+     "ainhoa_walk_S_2",
+     "ainhoa_walk_S_3",
+     "ainhoa_walk_S_4",
+     "ainhoa_walk_S_5"
+    ],
+    "E": [
+     "ainhoa_walk_E_0",
+     "ainhoa_walk_E_1",
+     "ainhoa_walk_E_2",
+     "ainhoa_walk_E_3",
+     "ainhoa_walk_E_4",
+     "ainhoa_walk_E_5"
+    ],
+    "N": [
+     "ainhoa_walk_N_0",
+     "ainhoa_walk_N_1",
+     "ainhoa_walk_N_2",
+     "ainhoa_walk_N_3",
+     "ainhoa_walk_N_4",
+     "ainhoa_walk_N_5"
+    ],
+    "W": [
+     "ainhoa_walk_W_0",
+     "ainhoa_walk_W_1",
+     "ainhoa_walk_W_2",
+     "ainhoa_walk_W_3",
+     "ainhoa_walk_W_4",
+     "ainhoa_walk_W_5"
+    ]
+   }
+  }
+ },
+ "notes": "Facings S,E,N generated, W = flipped E. Diagonal movement uses E/W (or S/N) by the dominant axis. Idle = design-sheet game-scale sprite (single frame; add a 1-px breathing bob in code). Other poses (sit, breathe, throw, juggle, kick, plant) are not drawn: use idle + tweens."
+}

@@ -1,0 +1,1432 @@
+{
+ "props": {
+  "fig_tree": {
+   "frame": "fig_tree",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 26,
+    "ry": 8
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.02,
+   "tags": [
+    "hub"
+   ]
+  },
+  "lemon_pot": {
+   "frame": "lemon_pot",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 11,
+    "ry": 5
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "hub"
+   ]
+  },
+  "gate_closed": {
+   "frame": "gate_closed",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 21,
+    "ry": 8
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "hub"
+   ]
+  },
+  "gate_open": {
+   "frame": "gate_open",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 21,
+    "ry": 8
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "hub"
+   ]
+  },
+  "topiary_cone": {
+   "frame": "topiary_cone",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 8,
+    "ry": 4
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "hub"
+   ]
+  },
+  "topiary_ball": {
+   "frame": "topiary_ball",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 9,
+    "ry": 4
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "hub"
+   ]
+  },
+  "lamp_post": {
+   "frame": "lamp_post",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 3,
+    "ry": 2
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "hub"
+   ]
+  },
+  "bench": {
+   "frame": "bench",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 10,
+    "ry": 5
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "hub"
+   ]
+  },
+  "firepit_lit": {
+   "frame": "firepit_lit",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 8,
+    "ry": 4
+   },
+   "shadow": "blob",
+   "light": {
+    "color": "#ff9a3a",
+    "radius": 110,
+    "z": 10,
+    "pulse": 0.15
+   },
+   "sway": 0.0,
+   "tags": [
+    "hub"
+   ]
+  },
+  "firepit_unlit": {
+   "frame": "firepit_unlit",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 8,
+    "ry": 4
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "hub"
+   ]
+  },
+  "hedge_south": {
+   "frame": "hedge_south",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 16,
+    "ry": 8
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "hub"
+   ]
+  },
+  "pot_small": {
+   "frame": "pot_small",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 4,
+    "ry": 2
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "hub"
+   ]
+  },
+  "lirio_sprout": {
+   "frame": "lirio_sprout",
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "flowers"
+   ]
+  },
+  "lirio_bud": {
+   "frame": "lirio_bud",
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.02,
+   "tags": [
+    "flowers"
+   ]
+  },
+  "lirio_bloom": {
+   "frame": "lirio_bloom",
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.02,
+   "tags": [
+    "flowers"
+   ]
+  },
+  "cardo_sprout": {
+   "frame": "cardo_sprout",
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "flowers"
+   ]
+  },
+  "cardo_bud": {
+   "frame": "cardo_bud",
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.02,
+   "tags": [
+    "flowers"
+   ]
+  },
+  "cardo_bloom": {
+   "frame": "cardo_bloom",
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.02,
+   "tags": [
+    "flowers"
+   ]
+  },
+  "farolillo_sprout": {
+   "frame": "farolillo_sprout",
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "flowers"
+   ]
+  },
+  "farolillo_bud": {
+   "frame": "farolillo_bud",
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.02,
+   "tags": [
+    "flowers"
+   ]
+  },
+  "farolillo_bloom": {
+   "frame": "farolillo_bloom",
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.02,
+   "tags": [
+    "flowers"
+   ]
+  },
+  "guayacan_sprout": {
+   "frame": "guayacan_sprout",
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "flowers"
+   ]
+  },
+  "guayacan_bud": {
+   "frame": "guayacan_bud",
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.02,
+   "tags": [
+    "flowers"
+   ]
+  },
+  "guayacan_bloom": {
+   "frame": "guayacan_bloom",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 6,
+    "ry": 3
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.02,
+   "tags": [
+    "rio"
+   ]
+  },
+  "sombra_sprout": {
+   "frame": "sombra_sprout",
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "flowers"
+   ]
+  },
+  "sombra_bud": {
+   "frame": "sombra_bud",
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.02,
+   "tags": [
+    "flowers"
+   ]
+  },
+  "sombra_bloom": {
+   "frame": "sombra_bloom",
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.02,
+   "tags": [
+    "flowers"
+   ]
+  },
+  "margarita_sprout": {
+   "frame": "margarita_sprout",
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "flowers"
+   ]
+  },
+  "margarita_bud": {
+   "frame": "margarita_bud",
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.02,
+   "tags": [
+    "flowers"
+   ]
+  },
+  "margarita_bloom": {
+   "frame": "margarita_bloom",
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.02,
+   "tags": [
+    "flowers"
+   ]
+  },
+  "hiedra_sprout": {
+   "frame": "hiedra_sprout",
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.02,
+   "tags": [
+    "flowers"
+   ]
+  },
+  "hiedra_bud": {
+   "frame": "hiedra_bud",
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.02,
+   "tags": [
+    "flowers"
+   ]
+  },
+  "hiedra_bloom": {
+   "frame": "hiedra_bloom",
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.02,
+   "tags": [
+    "flowers"
+   ]
+  },
+  "sprout_dormant": {
+   "frame": "sprout_dormant",
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "flowers"
+   ]
+  },
+  "ivy_curtain_l": {
+   "frame": "ivy_curtain_l",
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "theatre"
+   ]
+  },
+  "ivy_curtain_r": {
+   "frame": "ivy_curtain_r",
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "theatre"
+   ]
+  },
+  "audience_1": {
+   "frame": "audience_1",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 8,
+    "ry": 4
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "theatre"
+   ]
+  },
+  "audience_2": {
+   "frame": "audience_2",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 8,
+    "ry": 4
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "theatre"
+   ]
+  },
+  "audience_3": {
+   "frame": "audience_3",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 8,
+    "ry": 4
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "theatre"
+   ]
+  },
+  "audience_4": {
+   "frame": "audience_4",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 7,
+    "ry": 3
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "theatre"
+   ]
+  },
+  "prompter_box": {
+   "frame": "prompter_box",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 9,
+    "ry": 4
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "theatre"
+   ]
+  },
+  "pedestal": {
+   "frame": "pedestal",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 4,
+    "ry": 2
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "theatre"
+   ]
+  },
+  "mask_white": {
+   "frame": "mask_white",
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "theatre"
+   ]
+  },
+  "mask_gold": {
+   "frame": "mask_gold",
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "theatre"
+   ]
+  },
+  "mask_smile": {
+   "frame": "mask_smile",
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "theatre"
+   ]
+  },
+  "mask_cracked": {
+   "frame": "mask_cracked",
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "theatre"
+   ]
+  },
+  "mask_ribbon": {
+   "frame": "mask_ribbon",
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "theatre"
+   ]
+  },
+  "mask_dark": {
+   "frame": "mask_dark",
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "theatre"
+   ]
+  },
+  "bramble_l": {
+   "frame": "bramble_l",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 18,
+    "ry": 8
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "zarzal"
+   ]
+  },
+  "bramble_m": {
+   "frame": "bramble_m",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 12,
+    "ry": 6
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "zarzal"
+   ]
+  },
+  "bramble_s": {
+   "frame": "bramble_s",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 6,
+    "ry": 3
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "zarzal"
+   ]
+  },
+  "bramble_l_low": {
+   "frame": "bramble_l_low",
+   "sort": "flat",
+   "collider": null,
+   "shadow": "none",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "zarzal"
+   ]
+  },
+  "bramble_m_low": {
+   "frame": "bramble_m_low",
+   "sort": "flat",
+   "collider": null,
+   "shadow": "none",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "zarzal"
+   ]
+  },
+  "stump": {
+   "frame": "stump",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 9,
+    "ry": 4
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "zarzal"
+   ]
+  },
+  "vine_knot": {
+   "frame": "vine_knot",
+   "sort": "flat",
+   "collider": null,
+   "shadow": "none",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "zarzal"
+   ]
+  },
+  "thistle_gold": {
+   "frame": "thistle_gold",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 5,
+    "ry": 2
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "zarzal"
+   ]
+  },
+  "thistle_gold2": {
+   "frame": "thistle_gold2",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 5,
+    "ry": 2
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "zarzal"
+   ]
+  },
+  "thistle_brown": {
+   "frame": "thistle_brown",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 5,
+    "ry": 2
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "zarzal"
+   ]
+  },
+  "lamp_unlit": {
+   "frame": "lamp_unlit",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 3,
+    "ry": 2
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "huerto"
+   ]
+  },
+  "lamp_lit": {
+   "frame": "lamp_lit",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 3,
+    "ry": 2
+   },
+   "shadow": "blob",
+   "light": {
+    "color": "#ffb24a",
+    "radius": 90,
+    "z": 40,
+    "pulse": 0.08
+   },
+   "sway": 0.0,
+   "tags": [
+    "huerto"
+   ]
+  },
+  "wheelbarrow": {
+   "frame": "wheelbarrow",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 9,
+    "ry": 4
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "huerto"
+   ]
+  },
+  "mirror_a": {
+   "frame": "mirror_a",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 4,
+    "ry": 2
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "huerto"
+   ]
+  },
+  "mirror_b": {
+   "frame": "mirror_b",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 4,
+    "ry": 2
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "huerto"
+   ]
+  },
+  "socket": {
+   "frame": "socket",
+   "sort": "flat",
+   "collider": null,
+   "shadow": "none",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "huerto"
+   ]
+  },
+  "socket_lantern": {
+   "frame": "socket_lantern",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 4,
+    "ry": 2
+   },
+   "shadow": "blob",
+   "light": {
+    "color": "#ffb24a",
+    "radius": 60,
+    "z": 12,
+    "pulse": 0.1
+   },
+   "sway": 0.0,
+   "tags": [
+    "huerto"
+   ]
+  },
+  "lantern": {
+   "frame": "lantern",
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "huerto"
+   ]
+  },
+  "watering_can": {
+   "frame": "watering_can",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 4,
+    "ry": 2
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "huerto"
+   ]
+  },
+  "sprout_lit": {
+   "frame": "sprout_lit",
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": {
+    "color": "#ffe08a",
+    "radius": 24,
+    "z": 6,
+    "pulse": 0.2
+   },
+   "sway": 0.0,
+   "tags": [
+    "huerto"
+   ]
+  },
+  "sprout_dark": {
+   "frame": "sprout_dark",
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "huerto"
+   ]
+  },
+  "willow": {
+   "frame": "willow",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 30,
+    "ry": 8
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.02,
+   "tags": [
+    "rio"
+   ]
+  },
+  "reeds_a": {
+   "frame": "reeds_a",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 5,
+    "ry": 2
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.02,
+   "tags": [
+    "rio"
+   ]
+  },
+  "reeds_b": {
+   "frame": "reeds_b",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 4,
+    "ry": 2
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.02,
+   "tags": [
+    "rio"
+   ]
+  },
+  "bridge_l": {
+   "frame": "bridge_l",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 14,
+    "ry": 7
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "rio"
+   ]
+  },
+  "bridge_r": {
+   "frame": "bridge_r",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 14,
+    "ry": 7
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "rio"
+   ]
+  },
+  "stone_dark": {
+   "frame": "stone_dark",
+   "sort": "flat",
+   "collider": null,
+   "shadow": "none",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "rio"
+   ]
+  },
+  "stone_warm": {
+   "frame": "stone_warm",
+   "sort": "flat",
+   "collider": null,
+   "shadow": "none",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "rio"
+   ]
+  },
+  "stone_socket": {
+   "frame": "stone_socket",
+   "sort": "flat",
+   "collider": null,
+   "shadow": "none",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "rio"
+   ]
+  },
+  "shard_dark": {
+   "frame": "shard_dark",
+   "sort": "flat",
+   "collider": null,
+   "shadow": "none",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "rio"
+   ]
+  },
+  "shard_bright": {
+   "frame": "shard_bright",
+   "sort": "flat",
+   "collider": null,
+   "shadow": "none",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "rio"
+   ]
+  },
+  "seed_pouch": {
+   "frame": "seed_pouch",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 3,
+    "ry": 2
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "rio"
+   ]
+  },
+  "bridge_seg": {
+   "frame": "bridge_seg",
+   "sort": "flat",
+   "collider": null,
+   "shadow": "none",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "estanque"
+   ]
+  },
+  "bridge_end_s": {
+   "frame": "bridge_end_s",
+   "sort": "flat",
+   "collider": null,
+   "shadow": "none",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "estanque"
+   ]
+  },
+  "bridge_end_n": {
+   "frame": "bridge_end_n",
+   "sort": "flat",
+   "collider": null,
+   "shadow": "none",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "estanque"
+   ]
+  },
+  "night_flower_a": {
+   "frame": "night_flower_a",
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.02,
+   "tags": [
+    "estanque"
+   ]
+  },
+  "night_flower_b": {
+   "frame": "night_flower_b",
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.02,
+   "tags": [
+    "estanque"
+   ]
+  },
+  "stone_post": {
+   "frame": "stone_post",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 3,
+    "ry": 2
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "estanque"
+   ]
+  },
+  "rock_a": {
+   "frame": "rock_a",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 6,
+    "ry": 3
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "estanque"
+   ]
+  },
+  "rock_b": {
+   "frame": "rock_b",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 4,
+    "ry": 2
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "estanque"
+   ]
+  },
+  "rock_c": {
+   "frame": "rock_c",
+   "sort": "flat",
+   "collider": null,
+   "shadow": "none",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "estanque"
+   ]
+  },
+  "bush_a": {
+   "frame": "bush_a",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 9,
+    "ry": 4
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "estanque"
+   ]
+  },
+  "bush_b": {
+   "frame": "bush_b",
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 6,
+    "ry": 3
+   },
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "estanque"
+   ]
+  },
+  "grass_a": {
+   "frame": "grass_a",
+   "sort": "flat",
+   "collider": null,
+   "shadow": "none",
+   "light": null,
+   "sway": 0.02,
+   "tags": [
+    "estanque"
+   ]
+  },
+  "grass_b": {
+   "frame": "grass_b",
+   "sort": "flat",
+   "collider": null,
+   "shadow": "none",
+   "light": null,
+   "sway": 0.02,
+   "tags": [
+    "estanque"
+   ]
+  },
+  "note_stone": {
+   "frame": "note_stone",
+   "sort": "flat",
+   "collider": null,
+   "shadow": "none",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "estanque"
+   ]
+  },
+  "note_bottle": {
+   "frame": "note_bottle",
+   "sort": "flat",
+   "collider": null,
+   "shadow": "none",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "estanque"
+   ]
+  },
+  "note_pinned": {
+   "frame": "note_pinned",
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.0,
+   "tags": [
+    "estanque"
+   ]
+  },
+  "bloom_lirio": {
+   "frames": [
+    "bloom_lirio_0",
+    "bloom_lirio_1",
+    "bloom_lirio_2",
+    "bloom_lirio_3",
+    "bloom_lirio_4",
+    "bloom_lirio_5"
+   ],
+   "fps": 8,
+   "loop": false,
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.02,
+   "tags": [
+    "flowers",
+    "anim"
+   ]
+  },
+  "bloom_cardo": {
+   "frames": [
+    "bloom_cardo_0",
+    "bloom_cardo_1",
+    "bloom_cardo_2",
+    "bloom_cardo_3",
+    "bloom_cardo_4",
+    "bloom_cardo_5"
+   ],
+   "fps": 8,
+   "loop": false,
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.02,
+   "tags": [
+    "flowers",
+    "anim"
+   ]
+  },
+  "bloom_farolillo": {
+   "frames": [
+    "bloom_farolillo_0",
+    "bloom_farolillo_1",
+    "bloom_farolillo_2",
+    "bloom_farolillo_3",
+    "bloom_farolillo_4",
+    "bloom_farolillo_5"
+   ],
+   "fps": 8,
+   "loop": false,
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.02,
+   "tags": [
+    "flowers",
+    "anim"
+   ]
+  },
+  "bloom_guayacan": {
+   "frames": [
+    "bloom_guayacan_0",
+    "bloom_guayacan_1",
+    "bloom_guayacan_2",
+    "bloom_guayacan_3",
+    "bloom_guayacan_4",
+    "bloom_guayacan_5"
+   ],
+   "fps": 8,
+   "loop": false,
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.02,
+   "tags": [
+    "flowers",
+    "anim"
+   ]
+  },
+  "bloom_sombra": {
+   "frames": [
+    "bloom_sombra_0",
+    "bloom_sombra_1",
+    "bloom_sombra_2",
+    "bloom_sombra_3",
+    "bloom_sombra_4",
+    "bloom_sombra_5"
+   ],
+   "fps": 8,
+   "loop": false,
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.02,
+   "tags": [
+    "flowers",
+    "anim"
+   ]
+  },
+  "bloom_margarita": {
+   "frames": [
+    "bloom_margarita_0",
+    "bloom_margarita_1",
+    "bloom_margarita_2",
+    "bloom_margarita_3",
+    "bloom_margarita_4",
+    "bloom_margarita_5"
+   ],
+   "fps": 8,
+   "loop": false,
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.02,
+   "tags": [
+    "flowers",
+    "anim"
+   ]
+  },
+  "bloom_hiedra": {
+   "frames": [
+    "bloom_hiedra_0",
+    "bloom_hiedra_1",
+    "bloom_hiedra_2",
+    "bloom_hiedra_3",
+    "bloom_hiedra_4",
+    "bloom_hiedra_5"
+   ],
+   "fps": 8,
+   "loop": false,
+   "sort": "billboard",
+   "collider": null,
+   "shadow": "blob",
+   "light": null,
+   "sway": 0.02,
+   "tags": [
+    "flowers",
+    "anim"
+   ]
+  },
+  "firepit_anim": {
+   "frames": [
+    "fire_0",
+    "fire_1",
+    "fire_2",
+    "fire_3",
+    "fire_4",
+    "fire_5"
+   ],
+   "fps": 8,
+   "loop": true,
+   "sort": "billboard",
+   "collider": {
+    "type": "ellipse",
+    "rx": 10,
+    "ry": 5
+   },
+   "shadow": "none",
+   "light": {
+    "color": "#ff9a3a",
+    "radius": 110,
+    "z": 10,
+    "pulse": 0.15
+   },
+   "tags": [
+    "hub",
+    "anim"
+   ]
+  }
+ }
+}

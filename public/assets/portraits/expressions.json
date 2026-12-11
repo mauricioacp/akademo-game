@@ -1,0 +1,63 @@
+{
+ "expressions": {
+  "player": {
+   "0": "calm and neutral, listening",
+   "1": "a gentle smile",
+   "2": "thoughtful, eyes lowered",
+   "3": "surprised, eyebrows up"
+  },
+  "vera": {
+   "0": "calm attention, kind eyes",
+   "1": "a warm smile",
+   "2": "biting her tongue: lips pressed together, eyebrows raised",
+   "3": "moved, eyes shining, a small smile"
+  },
+  "dani": {
+   "0": "a big showman grin",
+   "1": "quiet and serious, no smile",
+   "2": "a shy small smile",
+   "3": "hurt, looking away"
+  },
+  "joel": {
+   "0": "a scowl, eyebrows down",
+   "1": "looking down, jaw tight",
+   "2": "a reluctant half-smile",
+   "3": "softened, eyes a little wet"
+  },
+  "ainhoa": {
+   "0": "a polite but stressed smile",
+   "1": "eyes wide, surprised by herself",
+   "2": "a relieved laugh",
+   "3": "exhausted, shoulders dropped"
+  },
+  "maru": {
+   "0": "dreamy, looking into the distance",
+   "1": "sad, eyes lowered",
+   "2": "a soft open smile",
+   "3": "quietly determined"
+  },
+  "leo": {
+   "0": "a nervous smile",
+   "1": "curious, looking up",
+   "2": "a relieved smile",
+   "3": "unsure, biting his lip"
+  },
+  "sombra": {
+   "0": "recoloured player: calm and neutral, listening",
+   "1": "recoloured player: a gentle smile",
+   "2": "recoloured player: thoughtful, eyes lowered",
+   "3": "recoloured player: surprised, eyebrows up"
+  }
+ },
+ "sizes": {
+  "bust": [
+   128,
+   128
+  ],
+  "face": [
+   64,
+   64
+  ]
+ },
+ "background": "flat dark blue-teal, opaque"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "akademo-game",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:playthrough": "node scripts/playthrough.mjs"
+  },
+  "dependencies": {
+    "@fontsource/figtree": "^5.2.5",
+    "@fontsource/pixelify-sans": "^5.2.5"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}

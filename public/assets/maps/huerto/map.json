@@ -1,0 +1,80 @@
+{
+ "world": {
+  "w": 480,
+  "h": 470,
+  "K": 0.6,
+  "unit": "1 wu = 1 art px; movement is in screen px (top-down 3/4, no projection for movement); K only squashes ground-plane effects"
+ },
+ "ground": "ground.png",
+ "walk": "walk.png (white = walkable, black = blocked; standing props add their own colliders from props.json)",
+ "features": {
+  "exits": [
+   {
+    "to": "hub",
+    "rect": [
+     220,
+     30,
+     40,
+     20
+    ]
+   }
+  ],
+  "grid": [
+   {
+    "x": 80,
+    "y": 190,
+    "w": 320,
+    "h": 110,
+    "cols": 10,
+    "rows": 6,
+    "cell": [
+     32,
+     18
+    ]
+   }
+  ],
+  "lamps": [
+   {
+    "i": 0,
+    "x": 40,
+    "y": 120
+   },
+   {
+    "i": 1,
+    "x": 440,
+    "y": 120
+   },
+   {
+    "i": 2,
+    "x": 40,
+    "y": 250
+   },
+   {
+    "i": 3,
+    "x": 440,
+    "y": 250
+   },
+   {
+    "i": 4,
+    "x": 40,
+    "y": 400
+   },
+   {
+    "i": 5,
+    "x": 440,
+    "y": 400
+   },
+   {
+    "i": 6,
+    "x": 240,
+    "y": 455
+   }
+  ]
+ },
+ "props": [],
+ "lights": [],
+ "ambient": {
+  "color": "#6a7fb0",
+  "intensity": 0.85
+ }
+}

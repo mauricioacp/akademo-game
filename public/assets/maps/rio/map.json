@@ -1,0 +1,100 @@
+{
+ "world": {
+  "w": 880,
+  "h": 270,
+  "K": 0.6,
+  "unit": "1 wu = 1 art px; movement is in screen px (top-down 3/4, no projection for movement); K only squashes ground-plane effects"
+ },
+ "ground": "ground.png",
+ "walk": "walk.png (white = walkable, black = blocked; standing props add their own colliders from props.json)",
+ "features": {
+  "exits": [
+   {
+    "to": "hub",
+    "rect": [
+     860,
+     195,
+     20,
+     40
+    ]
+   }
+  ],
+  "stones": [
+   {
+    "i": 0,
+    "x": 470,
+    "y": 160
+   },
+   {
+    "i": 1,
+    "x": 452,
+    "y": 150
+   },
+   {
+    "i": 2,
+    "x": 434,
+    "y": 140
+   },
+   {
+    "i": 3,
+    "x": 416,
+    "y": 130
+   },
+   {
+    "i": 4,
+    "x": 398,
+    "y": 120
+   },
+   {
+    "i": 5,
+    "x": 380,
+    "y": 110
+   }
+  ],
+  "shards": [
+   {
+    "i": 0,
+    "x": 560,
+    "y": 150
+   },
+   {
+    "i": 1,
+    "x": 620,
+    "y": 128
+   },
+   {
+    "i": 2,
+    "x": 680,
+    "y": 106
+   },
+   {
+    "i": 3,
+    "x": 740,
+    "y": 85
+   },
+   {
+    "i": 4,
+    "x": 800,
+    "y": 63
+   }
+  ],
+  "far_gate": [
+   {
+    "x": 850,
+    "y": 40
+   }
+  ],
+  "bridge": [
+   {
+    "x": 300,
+    "y": 170
+   }
+  ]
+ },
+ "props": [],
+ "lights": [],
+ "ambient": {
+  "color": "#6a7fb0",
+  "intensity": 0.85
+ }
+}
